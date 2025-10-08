@@ -1,6 +1,7 @@
 # About Me: 
 - Top Scholar at the University of South Carolina
 - Computer Engineering Major with a concentration in AI/ML
+- Machine Learning Researcher @ Unmanned Systems and Robotics Lab
 - Machine Learning Researcher @ Intelligent Circuits, Architectures and Systems Lab
 
 ## Tech Stack
